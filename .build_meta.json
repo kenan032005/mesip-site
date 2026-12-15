@@ -1,7 +1,7 @@
 {
- "build_timestamp": "2026-12-15 16:56:38",
- "build_timestamp_epoch": 1797342998,
- "git_commit": "local-20261215165638",
+ "build_timestamp": "2026-12-15 20:22:33",
+ "build_timestamp_epoch": 1797355353,
+ "git_commit": "local-20261215202233",
  "public_report_count": 78,
  "published_ids": [
   183,
@@ -84,7 +84,7 @@
   162
  ],
  "schema_version": "pro-public-v2",
- "data_generated_at": "2026-12-15T16:56:38",
+ "data_generated_at": "2026-12-15T20:22:33",
  "build_meta": {
   "build_timestamp": "2026-12-15 16:56:31",
   "build_timestamp_epoch": 1797342991,
