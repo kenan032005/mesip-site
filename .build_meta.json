@@ -1,7 +1,7 @@
 {
- "build_timestamp": "2026-12-18 19:36:49",
- "build_timestamp_epoch": 1797611809,
- "git_commit": "local-20261218193649",
+ "build_timestamp": "2026-12-18 20:48:05",
+ "build_timestamp_epoch": 1797616085,
+ "git_commit": "local-20261218204805",
  "public_report_count": 77,
  "published_ids": [
   183,
@@ -83,13 +83,13 @@
   117
  ],
  "schema_version": "pro-public-v2",
- "data_generated_at": "2026-12-18T19:36:49",
+ "data_generated_at": "2026-12-18T20:48:05",
  "build_meta": {
-  "build_timestamp": "2026-12-18 19:36:42",
-  "build_timestamp_epoch": 1797611802,
-  "git_commit": "local-20261218193642",
+  "build_timestamp": "2026-12-18 20:47:58",
+  "build_timestamp_epoch": 1797616078,
+  "git_commit": "local-20261218204758",
   "public_report_count": 77,
-  "data_generated_at": "2026-12-18T19:36:42",
+  "data_generated_at": "2026-12-18T20:47:58",
   "schema_version": "pro-public-v2"
  }
 }
